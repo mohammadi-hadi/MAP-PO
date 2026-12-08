@@ -21,3 +21,21 @@ keywords:
   - perspectivism
   - sexism-detection
   - llm
+preferred-citation:
+  type: generic
+  title: "Learning Sexism Detection Using Multi-Agent Perspectivist Preference Optimization"
+  authors:
+    - family-names: Mohammadi
+      given-names: Hadi
+      orcid: "https://orcid.org/0000-0003-0860-9200"
+    - family-names: Shahedi
+      given-names: Tina
+    - family-names: Bagheri
+      given-names: Robert A.
+    - family-names: Dastani
+      given-names: Mehdi
+    - family-names: Raeissi
+      given-names: Masoume M.
+  year: 2026
+  url: "https://arxiv.org/abs/2608.04056"
+  notes: "arXiv preprint arXiv:2608.04056"

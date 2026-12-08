@@ -211,9 +211,18 @@ without the raw data.
 
 ## Citation
 
-The accompanying paper is available as a preprint:
-[arXiv:2608.04056](https://arxiv.org/abs/2608.04056). Please cite it for the method, and the
-Zenodo archive for the code: [10.5281/zenodo.21803549](https://doi.org/10.5281/zenodo.21803549).
+The method is described in the preprint *Learning Sexism Detection Using Multi-Agent Perspectivist Preference Optimization* by Hadi Mohammadi, Tina Shahedi, Robert A. Bagheri, Mehdi Dastani and Masoume M. Raeissi ([arXiv:2608.04056](https://arxiv.org/abs/2608.04056)). Please cite it for the method, and the Zenodo archive for the code ([10.5281/zenodo.21805589](https://doi.org/10.5281/zenodo.21805589)).
+
+```bibtex
+@misc{mohammadi2026mappo,
+  title         = {Learning Sexism Detection Using Multi-Agent Perspectivist Preference Optimization},
+  author        = {Mohammadi, Hadi and Shahedi, Tina and Bagheri, Robert A. and Dastani, Mehdi and Raeissi, Masoume M.},
+  year          = {2026},
+  eprint        = {2608.04056},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2608.04056}
+}
+```
 
 ## License
 
