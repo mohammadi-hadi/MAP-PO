@@ -16,8 +16,8 @@ trains one LLM agent per cluster with SFT / DPO / GRPO, and lets the agents vote
 
 Most sexism-detection systems collapse six annotator labels into one gold label and train on
 that, discarding the disagreement. MAP-PO (Multi-Agent Perspectivist Preference Optimization)
-treats the disagreement as the signal. Annotators are clustered by **labeling behavior** —
-YES rate, agreement rate, and label entropy — into three groups per language. One LLM agent
+treats the disagreement as the signal. Annotators are clustered by **labeling behavior**
+(YES rate, agreement rate, and label entropy) into three groups per language. One LLM agent
 is fine-tuned per cluster with supervised fine-tuning, then with a preference-optimization
 objective (DPO, Mars-PO, or GRPO with a convex individual/team reward). The three agents
 vote, and their disagreement doubles as an uncertainty signal.
@@ -41,15 +41,15 @@ normalized at load time).
 
 ## What it demonstrates
 
-- **Behavioral annotator clustering** — k-means over YES rate, agreement rate, and label
+- **Behavioral annotator clustering**: k-means over YES rate, agreement rate, and label
   entropy; demographics are shown *not* to predict cluster membership
-- **One agent per perspective** — three fine-tuned agents vote on the final label, and both
+- **One agent per perspective**: three fine-tuned agents vote on the final label, and both
   per-cluster fidelity and team accuracy are reported
-- **Three optimization stages** — SFT, DPO / Mars-PO (individual preference), and GRPO by
+- **Three optimization stages**: SFT, DPO / Mars-PO (individual preference), and GRPO by
   rejection sampling with a convex individual/team reward
-- **Dual backbones** — the OpenAI `gpt-4.1-mini` fine-tuning API and local Qwen3-8B via MLX
+- **Dual backbones**: the OpenAI `gpt-4.1-mini` fine-tuning API and local Qwen3-8B via MLX
   LoRA on Apple Silicon
-- **Restart-safe pipelines** — the local runner keeps state in `artifacts/local_state.json`;
+- **Restart-safe pipelines**: the local runner keeps state in `artifacts/local_state.json`;
   the OpenAI suite resumes from `artifacts/openai_es_state.json`
 
 ## Results
@@ -68,7 +68,7 @@ GPT-EN also has Mars-PO (88.8) and SFT-pure (88.4); Qwen-EN has a label-balanced
 
 **[RESULTS.md](RESULTS.md)** presents every experiment (all tables, sweeps, ablations,
 fidelity, clustering) in one generated document; per-text agent votes are in
-`artifacts/predictions/` (text IDs and labels only — no tweet text, per the EXIST usage
+`artifacts/predictions/` (text IDs and labels only, no tweet text, per the EXIST usage
 agreement).
 
 ### Key findings
@@ -138,7 +138,7 @@ python3 src/evaluation/generate_results_md.py     # regenerate RESULTS.md from a
 
 - The homegrown metrics are tested against scikit-learn on random labelings.
 - The committed prediction files are tested to contain text IDs, votes and probabilities
-  only — the EXIST data may not be redistributed, and CI enforces that forever.
+  only: the EXIST data may not be redistributed, and CI enforces that forever.
 - `RESULTS.md` is generated from `artifacts/`; CI regenerates it on every push and fails
   if the committed document and the committed artifacts ever disagree.
 
@@ -202,12 +202,12 @@ without the raw data.
 
 ## Related work
 
-- [Exist-2023](https://github.com/mohammadi-hadi/Exist-2023) — BERT / XLM-RoBERTa / DistilBERT
+- [Exist-2023](https://github.com/mohammadi-hadi/Exist-2023): BERT / XLM-RoBERTa / DistilBERT
   voting ensemble for the EXIST 2023 shared task (CLEF 2023)
-- [Sexism-Detection-in-Social-Media](https://github.com/mohammadi-hadi/Sexism-Detection-in-Social-Media)
-  — mirror of the EXIST 2023 system notebook
-- [Explainable-Sexism-Detection](https://github.com/mohammadi-hadi/Explainable-Sexism-Detection)
-  — transparent sexism-detection pipeline with SHAP explanations (Applied Sciences, 2024)
+- [Sexism-Detection-in-Social-Media](https://github.com/mohammadi-hadi/Sexism-Detection-in-Social-Media):
+  mirror of the EXIST 2023 system notebook
+- [Explainable-Sexism-Detection](https://github.com/mohammadi-hadi/Explainable-Sexism-Detection):
+  transparent sexism-detection pipeline with SHAP explanations (Applied Sciences, 2024)
 
 ## Citation
 
@@ -231,7 +231,7 @@ EXIST 2024 data is not included and is governed by its own usage agreement.
 
 ## Contact
 
-- **Hadi Mohammadi** — Utrecht University
+- **Hadi Mohammadi**, Utrecht University
 - Website: [mohammadi.cv](https://mohammadi.cv)
 
 ## Acknowledgments
